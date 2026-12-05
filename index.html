@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johnny Vernin — Vibecoding e agentes de IA em produção</title>
+<meta name="description" content="Johnny Vernin: vibecoding — agentes de IA em produção, automações, integrações via API e sites publicados.">
+<style>
+  :root{--bg:#0b0d0c;--panel:#121614;--line:#222a26;--txt:#e8ece9;--dim:#93a09a;--accent:#6ee7a8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:64px 24px 96px}
+  .tag{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 18px}
+  h1 span{color:var(--dim)}
+  p.lead{font-size:18px;color:#c9d2cd;max-width:62ch;margin:0 0 10px}
+  .meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+  a.chip{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--panel);color:var(--txt);text-decoration:none;padding:8px 12px;border-radius:999px;font:13px/1 ui-monospace,SFMono-Regular,Menlo,monospace}
+  a.chip:hover{border-color:var(--accent);color:var(--accent)}
+  h2{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
+  .method div{border-left:2px solid var(--accent);padding-left:12px}
+  .method strong{display:block;font-size:15px;margin-bottom:4px}
+  .method span{font-size:14px;color:var(--dim)}
+  .case{padding:22px 0;border-bottom:1px solid var(--line)}
+  .case:last-child{border-bottom:none}
+  .case h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
+  .case p{margin:0 0 12px;color:#b9c4be;max-width:66ch}
+  .stack{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--dim)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .card{display:block;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:16px;text-decoration:none;color:var(--txt)}
+  .card:hover{border-color:var(--accent)}
+  .card strong{display:block;font-size:15px;margin-bottom:4px}
+  .card span{font-size:13px;color:var(--dim)}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tag">Vibecoding · Agentes de IA · Produção</div>
+  <h1>Johnny Vernin <span>— construo com IA na velocidade de uma conversa e entrego em produção.</span></h1>
+  <p class="lead">Vibecoding é o meu método: eu defino o produto, dito a arquitetura e dirijo os modelos — e o que sai é sistema rodando todos os dias, não protótipo de slide. Hoje opero uma frota de agentes que cobre operação jurídica, atendimento no WhatsApp, publicação de conteúdo e monitoramento.</p>
+  <div class="method">
+    <div><strong>Eu decido, o modelo digita</strong><span>Escopo, dados e regra de negócio são meus. A IA acelera a execução, não a escolha.</span></div>
+    <div><strong>Velocidade de conversa</strong><span>Do pedido ao sistema no ar em horas ou dias, não em trimestres.</span></div>
+    <div><strong>Verificado antes de entregar</strong><span>Testo no caminho real: se não passou pelo teste, não está pronto.</span></div>
+  </div>
+  <div class="meta">
+    <a class="chip" href="https://github.com/johnnyvernin">GitHub</a>
+    <a class="chip" href="https://hotelpousadadopapa.com">hotelpousadadopapa.com</a>
+    <a class="chip" href="https://lilianevernin.adv.br">lilianevernin.adv.br</a>
+  </div>
+  <h2>O que está rodando</h2>
+  <div class="case">
+    <h3>Frota de agentes de IA em produção</h3>
+    <p>14 agentes e 30 rotinas agendadas executando trabalho todo dia: captura de dados, análise, relatórios e tarefas com aprovação humana onde há risco. Cada agente tem escopo, ferramentas e limites próprios, e o resultado é conferido antes de ser declarado concluído — o oposto de automação que só "parece" funcionar.</p>
+    <div class="stack">Python · Node · Docker · MCP · APIs de LLM · Postgres</div>
+  </div>
+  <div class="case">
+    <h3>Operação jurídica automatizada</h3>
+    <p>Pipeline que lê publicações oficiais (DJEN/Comunica PJe) e e-mail em modo somente leitura, cruza com a base de processos e prazos, cadastra só o fato confirmado e entrega briefing diário no WhatsApp separando prazo judicial de tarefa interna — o que ficou em dúvida vai marcado para revisão humana.</p>
+    <div class="stack">APIs públicas do CNJ · Gmail API · Notion API · WhatsApp</div>
+  </div>
+  <div class="case">
+    <h3>Atendimento por WhatsApp com IA</h3>
+    <p>Agente conectado ao Chatwoot com duas linhas próprias (WAHA), transcrição de áudio, leitura de documentos, persona configurável e memória do cliente. Inclui migração de provedor sem downtime e supervisão de runtime para falha de modelo.</p>
+    <div class="stack">WAHA · Chatwoot · Docker · LLM</div>
+  </div>
+  <div class="case">
+    <h3>Conteúdo e SEO/GEO automatizados</h3>
+    <p>Blog jurídico com geração assistida de pauta, dados estruturados, otimização para busca tradicional e para motores de resposta por IA, e rotinas de captação. Publicação versionada, não manual.</p>
+    <div class="stack">HTML · Schema.org · automação de publicação</div>
+  </div>
+  <div class="case">
+    <h3>Rede de sites e landing pages</h3>
+    <p>Site de reservas de pousada e um gerador de landing pages em lote que produz e valida dezenas de páginas a partir de template, com controle de publicação por lote e homologação separada.</p>
+    <div class="stack">HTML/CSS · Docker · Cloudflare Workers · D1</div>
+  </div>
+  <div class="case">
+    <h3>crawl-stack — MCP de busca e leitura web</h3>
+    <p>Servidor MCP self-hosted unindo Crawl4AI e SearXNG numa única interface, substituindo um serviço pago por infraestrutura própria. Usado por todos os agentes da frota.</p>
+    <div class="stack">Python · MCP · Crawl4AI · SearXNG · Docker · código privado</div>
+  </div>
+  <h2>Experimentos abertos</h2>
+  <p class="lead" style="font-size:15px;color:var(--dim);margin-bottom:18px">Ideias que viraram código em uma tarde, em vibecoding.</p>
+  <div class="grid">
+    <a class="card" href="https://github.com/johnnyvernin/tempsecret"><strong>tempsecret</strong><span>Senhas e tokens criptografados</span></a>
+    <a class="card" href="https://github.com/johnnyvernin/botzap"><strong>botzap</strong><span>Bot de WhatsApp em Python</span></a>
+    <a class="card" href="https://github.com/johnnyvernin/locksmith-crm-py"><strong>locksmith-crm-py</strong><span>Financeiro e estoque para pequenos negócios</span></a>
+    <a class="card" href="https://github.com/johnnyvernin/One-Second-Daily"><strong>One-Second-Daily</strong><span>App Android (Kotlin)</span></a>
+    <a class="card" href="https://github.com/johnnyvernin/alexa-chatgpt-skill"><strong>alexa-chatgpt-skill</strong><span>Skill de Alexa com API de LLM</span></a>
+    <a class="card" href="https://github.com/johnnyvernin/AI-Image-Detector-MVP"><strong>AI-Image-Detector-MVP</strong><span>Detector de imagens geradas por IA</span></a>
+  </div>
+  <footer>O trabalho de produção é automação interna e código privado — disponível para revisão sob demanda.</footer>
+</div>
+</body>
+</html>
