@@ -81,6 +81,13 @@
     <p>Servidor MCP self-hosted unindo Crawl4AI e SearXNG numa única interface, substituindo um serviço pago por infraestrutura própria. Usado por todos os agentes da frota.</p>
     <div class="stack">Python · MCP · Crawl4AI · SearXNG · Docker · código privado</div>
   </div>
+  <div class="case">
+    <h3>Operação: sites, servidores e serviços</h3>
+    <p>Não entrego só o código — opero a infraestrutura. Três sites em produção: pousadasbr.com (diretório com cerca de 2.900 páginas), hotelpousadadopapa.com e lilianevernin.adv.br. Por trás deles, um gerador de páginas em lote com publicação controlada e os serviços self-hosted que sustentam a frota (busca web via MCP, OCR, ponte de WhatsApp) em stacks Docker em dois servidores.</p>
+    <p>Serviço que deixa de fazer sentido é desligado, não esquecido: a API de otimização de imagens (Pixifyer) foi desativada em dez/2026, com código e stack arquivados. Watchdog de filas e verificação pós-deploy rodam em cima de tudo.</p>
+    <div class="stack">Docker · Cloudflare Workers + D1 · VPS · deploy por SFTP · monitoramento</div>
+  </div>
+
   <h2>Experimentos abertos</h2>
   <p class="lead" style="font-size:15px;color:var(--dim);margin-bottom:18px">Ideias que viraram código em uma tarde, em vibecoding.</p>
   <div class="grid">
