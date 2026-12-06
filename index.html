@@ -1,126 +1,106 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Johnny Vernin — Vibecoding e agentes de IA em produção</title>
-<meta name="description" content="Johnny Vernin: vibecoding — agentes de IA em produção, automações, integrações via API e sites publicados.">
-<style>
-  :root{--bg:#0b0d0c;--panel:#121614;--line:#222a26;--txt:#e8ece9;--dim:#93a09a;--accent:#6ee7a8}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
-  .wrap{max-width:860px;margin:0 auto;padding:64px 24px 96px}
-  .tag{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-  h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:-.02em;margin:14px 0 18px}
-  h1 span{color:var(--dim)}
-  p.lead{font-size:18px;color:#c9d2cd;max-width:62ch;margin:0 0 10px}
-  .meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
-  a.chip{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--panel);color:var(--txt);text-decoration:none;padding:8px 12px;border-radius:999px;font:13px/1 ui-monospace,SFMono-Regular,Menlo,monospace}
-  a.chip:hover{border-color:var(--accent);color:var(--accent)}
-  h2{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:64px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-  .method{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
-  .method div{border-left:2px solid var(--accent);padding-left:12px}
-  .method strong{display:block;font-size:15px;margin-bottom:4px}
-  .method span{font-size:14px;color:var(--dim)}
-  .case{padding:22px 0;border-bottom:1px solid var(--line)}
-  .case:last-child{border-bottom:none}
-  .case h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
-  .case p{margin:0 0 12px;color:#b9c4be;max-width:66ch}
-  .stack{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--dim)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-  .card{display:block;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:16px;text-decoration:none;color:var(--txt)}
-  .card:hover{border-color:var(--accent)}
-  .card strong{display:block;font-size:15px;margin-bottom:4px}
-  .card span{font-size:13px;color:var(--dim)}
-  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <div class="tag">Vibecoding · Agentes de IA · Produção</div>
-  <h1>Johnny Vernin <span>— construo com IA na velocidade de uma conversa e entrego em produção.</span></h1>
-  <p class="lead">Vibecoding é o meu método: eu defino o produto, dito a arquitetura e dirijo os modelos — e o que sai é sistema rodando todos os dias, não protótipo de slide. Hoje opero uma frota de agentes que cobre operação jurídica, atendimento no WhatsApp, publicação de conteúdo e monitoramento.</p>
-  <div class="method">
-    <div><strong>Eu decido, o modelo digita</strong><span>Escopo, dados e regra de negócio são meus. A IA acelera a execução, não a escolha.</span></div>
-    <div><strong>Velocidade de conversa</strong><span>Do pedido ao sistema no ar em horas ou dias, não em trimestres.</span></div>
-    <div><strong>Verificado antes de entregar</strong><span>Testo no caminho real: se não passou pelo teste, não está pronto.</span></div>
-  </div>
-  <div class="meta">
-    <a class="chip" href="https://github.com/johnnyvernin">GitHub</a>
-    <a class="chip" href="https://hotelpousadadopapa.com">hotelpousadadopapa.com</a>
-    <a class="chip" href="https://lilianevernin.adv.br">lilianevernin.adv.br</a>
-  </div>
-  <h2>O que está rodando</h2>
-  <div class="case">
-    <h3>Frota de agentes de IA em produção</h3>
-    <p>14 agentes e 30 rotinas agendadas executando trabalho todo dia: captura de dados, análise, relatórios e tarefas com aprovação humana onde há risco. Cada agente tem escopo, ferramentas e limites próprios, e o resultado é conferido antes de ser declarado concluído — o oposto de automação que só "parece" funcionar.</p>
-    <div class="stack">Python · Node · Docker · MCP · APIs de LLM · Postgres</div>
-  </div>
-  <div class="case">
-    <h3>Operação jurídica automatizada</h3>
-    <p>Pipeline que lê publicações oficiais (DJEN/Comunica PJe) e e-mail em modo somente leitura, cruza com a base de processos e prazos, cadastra só o fato confirmado e entrega briefing diário no WhatsApp separando prazo judicial de tarefa interna — o que ficou em dúvida vai marcado para revisão humana.</p>
-    <div class="stack">APIs públicas do CNJ · Gmail API · Notion API · WhatsApp</div>
-  </div>
-  <div class="case">
-    <h3>Atendimento por WhatsApp com IA</h3>
-    <p>Agente conectado ao Chatwoot com duas linhas próprias (WAHA), transcrição de áudio, leitura de documentos, persona configurável e memória do cliente. Inclui migração de provedor sem downtime e supervisão de runtime para falha de modelo.</p>
-    <div class="stack">WAHA · Chatwoot · Docker · LLM</div>
-  </div>
-  <div class="case">
-    <h3>Conteúdo e SEO/GEO automatizados</h3>
-    <p>Blog jurídico com geração assistida de pauta, dados estruturados, otimização para busca tradicional e para motores de resposta por IA, e rotinas de captação. Publicação versionada, não manual.</p>
-    <div class="stack">HTML · Schema.org · automação de publicação</div>
-  </div>
-  <div class="case">
-    <h3>Rede de sites e landing pages</h3>
-    <p>Site de reservas de pousada e um gerador de landing pages em lote que produz e valida dezenas de páginas a partir de template, com controle de publicação por lote e homologação separada.</p>
-    <div class="stack">HTML/CSS · Docker · Cloudflare Workers · D1</div>
-  </div>
-  <div class="case">
-    <h3>crawl-stack — MCP de busca e leitura web</h3>
-    <p>Servidor MCP self-hosted unindo Crawl4AI e SearXNG numa única interface, substituindo um serviço pago por infraestrutura própria. Usado por todos os agentes da frota.</p>
-    <div class="stack">Python · MCP · Crawl4AI · SearXNG · Docker · código privado</div>
-  </div>
-  <div class="case">
-    <h3>Operação: dois servidores, ~60 serviços em Docker</h3>
-    <p>Os três sites em produção — pousadasbr.com (diretório com cerca de 2.900 páginas), hotelpousadadopapa.com e lilianevernin.adv.br — não rodam sozinhos. No servidor principal são 29 serviços em 18 stacks Docker Swarm mais 18 contêineres avulsos; no laboratório (Oracle, ARM64), 13 contêineres.</p>
-    <p>Atendimento e automação: Chatwoot, gateway de WhatsApp (WAHA) e n8n; PostgreSQL com pgvector, Redis, RabbitMQ e MinIO para dados, filas e arquivos; geração de documentos, anexos, relatórios e processamento de áudio e vídeo para transcrição das conversas. No laboratório: OCR de documentos digitalizados, coleta web (Crawl4AI + SearXNG) exposta como servidor MCP e relay de e-mail.</p>
-    <p>Solução que deixa de fazer sentido é desligada, não esquecida: a API de otimização de imagens (Pixifyer) foi desativada com código e stack arquivados, e o gateway de WhatsApp anterior está em aposentadoria depois da migração para o WAHA. Watchdog de filas e verificação pós-deploy rodam em cima de tudo.</p>
-    <div class="stack">Docker Swarm · Oracle ARM64 · Cloudflare Workers + D1 · PostgreSQL/pgvector · Redis · RabbitMQ · MinIO · Caddy</div>
-  </div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Johnny Vernin — production systems built with AI</title>
+<meta name="description" content="Vibe coding with guardrails: 14 agents, 30 scheduled jobs and about 60 services across two servers, running daily.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Johnny Vernin — production systems built with AI">
+<meta property="og:description" content="Vibe coding with guardrails: 14 agents, 30 scheduled jobs and about 60 services across two servers, running daily.">
+<meta property="og:url" content="https://johnnyvernin.github.io/">
+<link rel="alternate" hreflang="en" href="https://johnnyvernin.github.io/">
+<link rel="alternate" hreflang="pt-BR" href="https://johnnyvernin.github.io/pt/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b4462b'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' fill='%23f5f2ea' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<style>:root{--paper:#f5f2ea;--ink:#1c1c1a;--muted:#6b675f;--accent:#b4462b;--rule:#d8d2c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:72px 24px 96px}
+.top{display:flex;justify-content:space-between;align-items:baseline;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;color:var(--muted);letter-spacing:.01em}
+.top a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.top a:hover{color:var(--accent);border-color:var(--accent)}
+h1{font-size:clamp(32px,5.5vw,50px);line-height:1.08;letter-spacing:-.02em;margin:34px 0 20px;font-weight:400}
+h1 em{font-style:italic;color:var(--accent)}
+p{max-width:62ch}
+.lead{font-size:19px;color:#3a3a34;margin:0 0 12px}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin:30px 0 8px;padding:18px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:13px;color:var(--muted)}
+.stats b{display:block;font-size:20px;color:var(--ink);font-weight:600;letter-spacing:-.01em}
+h2{font-size:22px;font-weight:400;letter-spacing:-.01em;margin:64px 0 6px}
+h2:first-of-type{margin-top:56px}
+.sub{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:13px;color:var(--muted);margin:0 0 22px}
+h3{font-size:18px;font-weight:600;margin:38px 0 8px;letter-spacing:-.01em}
+p.body{margin:0 0 10px}
+.stack{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);margin:4px 0 0}
+table{width:100%;border-collapse:collapse;margin:8px 0 4px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:14px}
+th{text-align:left;font-weight:600;font-size:12px;text-transform:none;color:var(--muted);border-bottom:1px solid var(--rule);padding:8px 10px 8px 0}
+td{padding:9px 10px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top;color:#33332e}
+td:first-child{white-space:nowrap;color:var(--ink)}
+ul.plain{list-style:none;padding:0;margin:8px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:14px}
+ul.plain li{padding:9px 0;border-bottom:1px solid var(--rule);color:#33332e}
+ul.plain b{color:var(--ink);font-weight:600}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(180,70,43,.3)}
+a:hover{border-color:var(--accent)}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--rule);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:13px;color:var(--muted);line-height:1.7}</style></head><body><div class="wrap">
+<div class="top"><span>Johnny Vernin</span><span><a href="/pt/">Português</a></span></div>
 
-  <div class="case">
-    <h3>A frota: 14 agentes, cada um com um trabalho</h3>
-    <p>Não é um chatbot único — é um time de agentes com escopo separado, ferramentas próprias e aprovação humana onde há risco. Cada um roda em ciclo próprio e devolve resultado verificado.</p>
-    <div class="stack" style="font-size:13px;line-height:2;color:#b9c4be">
-    <b style="color:#e8ece9">Hermes</b> — conteúdo, SEO e GEO dos sites<br>
-    <b style="color:#e8ece9">Lince</b> — curadoria de conteúdo e perfil no LinkedIn<br>
-    <b style="color:#e8ece9">Vegeta</b> — análise de mercados de previsão e simulação de estratégias de trade em conta demo<br>
-    <b style="color:#e8ece9">Piccolo</b> — análise de carteira e planejamento de investimentos<br>
-    <b style="color:#e8ece9">Desapega</b> — anúncios e negociação de itens usados, com aprovação<br>
-    <b style="color:#e8ece9">Atlas</b> — saúde da infraestrutura: servidores, containers e serviços<br>
-    <b style="color:#e8ece9">Arquimedes</b> — arquitetura e planejamento de sistemas<br>
-    <b style="color:#e8ece9">Dédalo</b> — desenvolvimento com testes e pull request<br>
-    <b style="color:#e8ece9">Argos</b> — QA independente das entregas<br>
-    <b style="color:#e8ece9">Cipher</b> — engenharia reversa de apps e protocolos<br>
-    <b style="color:#e8ece9">DaVinci</b> — geração de imagens sob demanda<br>
-    <b style="color:#e8ece9">Ultron</b> — orquestração de WhatsApp<br>
-    <b style="color:#e8ece9">Dr. Eggbot</b> — desenho de novos agentes e rotinas<br>
-    <b style="color:#e8ece9">Jarvis</b> — coordenação geral
-    </div>
-  </div>
+<h1>I design the system. AI writes the code. <em>I check what ships.</em></h1>
 
-  <h2>Experimentos abertos</h2>
-  <p class="lead" style="font-size:15px;color:var(--dim);margin-bottom:18px">Ideias que viraram código em uma tarde, em vibecoding.</p>
-  <div class="grid">
-    <a class="card" href="https://github.com/johnnyvernin/tempsecret"><strong>tempsecret</strong><span>Senhas e tokens criptografados</span></a>
-    <a class="card" href="https://github.com/johnnyvernin/botzap"><strong>botzap</strong><span>Bot de WhatsApp em Python</span></a>
-    <a class="card" href="https://github.com/johnnyvernin/locksmith-crm-py"><strong>locksmith-crm-py</strong><span>Financeiro e estoque para pequenos negócios</span></a>
-    <a class="card" href="https://github.com/johnnyvernin/One-Second-Daily"><strong>One-Second-Daily</strong><span>App Android (Kotlin)</span></a>
-    <a class="card" href="https://github.com/johnnyvernin/alexa-chatgpt-skill"><strong>alexa-chatgpt-skill</strong><span>Skill de Alexa com API de LLM</span></a>
-    <a class="card" href="https://github.com/johnnyvernin/AI-Image-Detector-MVP"><strong>AI-Image-Detector-MVP</strong><span>Detector de imagens geradas por IA</span></a>
-  </div>
-  <footer>O trabalho de produção é automação interna e código privado — disponível para revisão sob demanda.</footer>
+<p class="lead">My method is vibe coding with guardrails: product and architecture decisions are mine, AI writes most of the code, and nothing ships until I have tested it on the real path. That setup runs 14 agents and about 60 services across two servers today.</p>
+
+<div class="stats">
+  <span><b>14</b>agents</span>
+  <span><b>30</b>scheduled jobs</span>
+  <span><b>~60</b>Docker services</span>
+  <span><b>3</b>sites in production</span>
 </div>
-</body>
-</html>
+
+<h2>Running in production</h2>
+<p class="sub">What went live and stayed up.</p>
+
+<h3>Agent fleet</h3>
+<p class="body">Each agent has its own scope, tools and limits, and runs on its own schedule. Work that carries risk waits for a human yes.</p>
+<table>
+<tr><th>Area</th><th>Agents</th><th>What they do</th></tr>
+<tr><td>Content</td><td>Hermes, Lince</td><td>SEO and GEO for the sites; LinkedIn content and profile</td></tr>
+<tr><td>Markets</td><td>Vegeta, Piccolo</td><td>Prediction markets and trade setups simulated on a demo account; portfolio analysis and planning</td></tr>
+<tr><td>Delivery</td><td>Arquimedes, Dédalo, Argos, Cipher, Dr. Eggbot, DaVinci</td><td>Architecture, implementation with tests and pull requests, independent QA, reverse engineering, new agent design, images</td></tr>
+<tr><td>Infra</td><td>Atlas, Ultron</td><td>Server and container health; WhatsApp routing</td></tr>
+<tr><td>Personal</td><td>Desapega</td><td>Used-item listings and buyer conversations, with approval</td></tr>
+<tr><td>Coordination</td><td>Jarvis</td><td>Splits the work and owns the gates</td></tr>
+</table>
+
+<h3>Legal operations without guessing</h3>
+<p class="body">Reads Brazil's official electronic court gazette (DJEN) and a read-only mailbox, matches every notice against the case database, records only confirmed facts, and sends a daily WhatsApp brief that separates court deadlines from internal tasks. Anything ambiguous is flagged for a lawyer instead of guessed.</p>
+<p class="stack">Brazil CNJ public APIs · Gmail API · Notion API · WhatsApp</p>
+
+<h3>WhatsApp support with AI</h3>
+<p class="body">Support agent on two dedicated numbers (WAHA) inside Chatwoot: audio transcription, document reading, configurable persona and customer memory. Includes a zero-downtime provider migration and a supervisor that restarts the agent when the model fails.</p>
+<p class="stack">WAHA · Chatwoot · Docker · LLM</p>
+
+<h3>Content and SEO/GEO</h3>
+<p class="body">At <a href="https://lilianevernin.adv.br">lilianevernin.adv.br</a>, topics come from Search Console and real client questions, every page ships with structured data, and an automated check runs against the live URL before publishing. Built for Google and for AI answer engines (GEO).</p>
+<p class="stack">HTML · Schema.org · publishing automation</p>
+
+<h3>Sites and a page generator</h3>
+<p class="body"><a href="https://pousadasbr.com">pousadasbr.com</a>, a directory with 2,907 pages, and <a href="https://hotelpousadadopapa.com">hotelpousadadopapa.com</a>, plus a generator that builds, validates and publishes landing pages in batches, with an isolated staging environment.</p>
+<p class="stack">HTML/CSS · Docker · Cloudflare Workers · D1</p>
+
+<h3>crawl-stack</h3>
+<p class="body">Self-hosted MCP server that puts Crawl4AI and SearXNG behind one interface, replacing a paid crawling service with owned infrastructure. Every agent in the fleet uses it.</p>
+<p class="stack">Python · MCP · Crawl4AI · SearXNG · Docker</p>
+
+<h3>Operations: two servers, ~60 Docker services</h3>
+<p class="body">Main server: 29 services across 18 Swarm stacks plus 18 standalone containers. Lab server (Oracle, ARM64): 13 containers. Support and automation run on Chatwoot, WAHA and n8n; PostgreSQL with pgvector, Redis, RabbitMQ and MinIO handle data, queues and files; document generation, attachments, reports and audio/video processing cover the transcription work.</p>
+<p class="body">On the lab server: OCR for scanned documents, web collection exposed as an MCP server, and an email relay. I also retire what stops earning its keep — the Pixifyer image API was archived with its code and stack, and the old WhatsApp gateway is being decommissioned after the WAHA migration. A queue watchdog and post-deploy checks watch all of it.</p>
+<p class="stack">Docker Swarm · Oracle ARM64 · PostgreSQL/pgvector · Redis · RabbitMQ · MinIO · Caddy</p>
+
+<h2>Side projects</h2>
+<p class="sub">Open code, built on the same loop.</p>
+<ul class="plain">
+<li><a href="https://github.com/johnnyvernin/tempsecret"><b>tempsecret</b></a> — encrypted sharing of passwords, tokens and secrets</li>
+<li><a href="https://github.com/johnnyvernin/botzap"><b>botzap</b></a> — WhatsApp bot in Python</li>
+<li><a href="https://github.com/johnnyvernin/locksmith-crm-py"><b>locksmith-crm-py</b></a> — finance and inventory for small businesses</li>
+<li><a href="https://github.com/johnnyvernin/One-Second-Daily"><b>One-Second-Daily</b></a> — Android app (Kotlin) for one-second-a-day videos</li>
+<li><a href="https://github.com/johnnyvernin/alexa-chatgpt-skill"><b>alexa-chatgpt-skill</b></a> — Alexa skill wired to an LLM API</li>
+<li><a href="https://github.com/johnnyvernin/AI-Image-Detector-MVP"><b>AI-Image-Detector-MVP</b></a> — experimental detector for AI-generated images</li>
+</ul>
+
+<footer>Most of this runs on private code — happy to walk through it on a call.<br>Updated December 2026 · <a href="https://github.com/johnnyvernin">github.com/johnnyvernin</a></footer>
+</div></body></html>
